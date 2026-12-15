@@ -1,0 +1,14 @@
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.deps.json
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.runtimeconfig.json
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/bin/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfoInputs.cache
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.AssemblyInfo.cs
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.csproj.CoreCompileInputs.cache
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.dll
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/refint/DelegatesAndLINQ.dll
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.pdb
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/DelegatesAndLINQ.genruntimeconfig.cache
+/Users/aashishadhikari/Desktop/c#/Workshop 6/DelegatesAndLINQ/obj/Debug/net10.0/ref/DelegatesAndLINQ.dll
